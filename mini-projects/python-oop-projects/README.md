@@ -1,16 +1,12 @@
 # 🎰 OOP Mini Projects - Casino Simulation
 
-🟡 Nivel: Medio → 🔴 Difícil
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Progressive-blue)
+![Topic](https://img.shields.io/badge/Topic-OOP-green)
 
-Serie de mini proyectos enfocados en Programación Orientada a Objetos (OOP) en Python, mostrando la evolución desde una lógica simple hasta una simulación interactiva completa de casino.
+> Serie de mini proyectos enfocados en Programación Orientada a Objetos (OOP) en Python, mostrando la evolución desde una lógica simple hasta una simulación interactiva completa de casino.
 
----
-
-⬅️ [Proyecto anterior](../hacking-the-fender/README.md)
-
-➡️ [Proyecto siguiente: Portfolio Project](../portfolio-project-py-terminal-game/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
@@ -67,5 +63,3 @@ python-oop-projects/
 ## 🚀 Objetivo
 
 Pasar de una implementación básica a una solución más estructurada y escalable utilizando OOP, entendiendo cómo modelar problemas del mundo real en código.
-
----

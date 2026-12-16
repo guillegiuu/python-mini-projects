@@ -1,20 +1,16 @@
-# 🧵 Scrabble Project
+# 🎲 Scrabble Project
 
-🟡 Medium (Intermediate)
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Dictionaries-green)
 
-Proyecto en Python que calcula el puntaje de palabras al estilo Scrabble utilizando estructuras de datos como diccionarios. Permite mapear letras a valores y sumar puntos de forma eficiente.
+> Proyecto en Python que calcula el puntaje de palabras al estilo Scrabble utilizando estructuras de datos como diccionarios. Permite mapear letras a valores y sumar puntos de forma eficiente.
 
----
-
-⬅️ [Proyecto anterior](../thread-shed/README.md)  
-
-➡️ [Proyecto siguiente](../hacking-the-fender/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 🚀 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Diccionarios (`dict`)
 - Iteración sobre diccionarios (`for`)
@@ -32,25 +28,20 @@ Proyecto en Python que calcula el puntaje de palabras al estilo Scrabble utiliza
 
 ---
 
-## 📤 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
-Clientes:
-['Alice', 'Bob', 'Charlie']
+Puntaje total de cada jugador:
+{'player1': 23, 'wordNerd': 29, 'Lexi Con': 31, 'Prof Reader': 31}
 
-Montos:
-[54.99, 23.50, 99.99]
-
-Productos:
-['white thread', 'blue thread', 'red thread']
-
-Total de ventas:
-178.48
+Resultado final:
+El jugador ganador es: Lexi Con
+Con un puntaje total de: 31
 ```
 
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo usar diccionarios para representar relaciones clave-valor
 - Cómo recorrer diccionarios para procesar datos

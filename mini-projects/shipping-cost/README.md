@@ -1,20 +1,16 @@
 # 🚚 Sal's Shipping
 
-🟡 Nivel: Medio
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Control-Flow-green)
 
-Programa en Python que calcula el costo de envío de un paquete usando distintos métodos y determina cuál es la opción más barata.
+> Programa en Python que calcula el costo de envío de un paquete usando distintos métodos y determina cuál es la opción más barata.
 
----
-
-⬅️ [Proyecto anterior](../magic-8-ball/README.md)
-
-➡️ [Proyecto siguiente](../gradebook/README.md)
-
-🏠 [Volver al menú de proyectos](../../README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📌 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Variables
 - Condicionales (`if`, `elif`, `else`)
@@ -25,13 +21,13 @@ Programa en Python que calcula el costo de envío de un paquete usando distintos
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./shipping-cost.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
 Peso del paquete: 4.8 lb
@@ -46,12 +42,9 @@ Costo más barato: $21.6
 
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo aplicar condicionales para resolver problemas reales
 - Cómo comparar múltiples resultados y elegir el menor
 - Cómo estructurar un programa con lógica clara
 - Cómo traducir reglas de negocio a código
-
-
-
