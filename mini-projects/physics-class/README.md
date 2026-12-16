@@ -1,20 +1,16 @@
 # ⚛️ Getting Ready for Physics Class
 
-🟡 Nivel: Medium
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Functions-green)
 
-Aplicación de funciones en Python para resolver fórmulas básicas de física y conversiones de temperatura.
+> Aplicación de funciones en Python para resolver fórmulas básicas de física y conversiones de temperatura.
 
----
-
-⬅️ [Proyecto anterior](../carlys-clippers/README.md)
-
-➡️ [Proyecto siguiente](../bicycle-world-cli/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📌 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Funciones (`def`)
 - Parámetros y `return`
@@ -24,24 +20,24 @@ Aplicación de funciones en Python para resolver fórmulas básicas de física y
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./07-physics_class.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
 Conversión de temperatura:
-100 grados Fahrenheit son 37.77 grados Celsius.
+100 grados Fahrenheit son 37.77777777777778 grados Celsius.
 0 grados Celsius son 32.0 grados Fahrenheit.
 
 Cálculos físicos:
-El tren GE genera XXXX Newtons de fuerza.
+El tren GE genera 226800 Newtons de fuerza.
 ```
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo usar funciones para reutilizar lógica
 - Cómo aplicar fórmulas matemáticas en código

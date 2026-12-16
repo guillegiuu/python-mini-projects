@@ -1,20 +1,16 @@
 # 🎱 Magic 8 Ball
 
-🟢 Nivel: Fácil
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Easy-brightgreen)
+![Topic](https://img.shields.io/badge/Topic-Control-Flow-green)
 
-Simulación de una bola mágica que responde preguntas al azar.
+> Simulación de una bola mágica que responde preguntas al azar.
 
----
-
-⬅️ [Proyecto anterior](../loveseats-receipts/README.md)
-
-➡️ [Proyecto siguiente](../shipping-cost/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📌 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Variables
 - Strings
@@ -25,20 +21,20 @@ Simulación de una bola mágica que responde preguntas al azar.
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./03-magic_8_ball.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
 Guille pregunta: ¿Voy a terminar Codecademy?
 Respuesta de la bola mágica: Sí, definitivamente
 ```
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo usar números aleatorios
 - Cómo conectar condiciones con respuestas distintas

@@ -1,32 +1,29 @@
 # 🎮 Survival: The First Night
 
-🟡 Nivel: Medio  
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-CLI-Game-green)
 
-📚 Portfolio Project - Codecademy
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 🧠 Descripción
+## 🎯 Descripción
 
 **Survival: The First Night** es un juego interactivo en terminal desarrollado en Python, donde el jugador debe tomar decisiones para sobrevivir su primera noche en un entorno hostil.
 
 A lo largo de la partida, el usuario elige entre distintas acciones, recolecta recursos y enfrenta distintos resultados según sus decisiones.
 
-⬅️ [Proyecto anterior](../python-oop-projects/README.md)  
-
-➡️ [Proyecto siguiente](../towers_of_hanoi/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
 
 ---
 
-## 💻 Ver código
+## 💻 Código
 
 [Ver código](https://github.com/guillegiuu/python-mini-projects/blob/main/mini-projects/portfolio-project-py-terminal-game/python-terminal-game.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 ```
 === SURVIVE THE FIRST NIGHT ===
 
@@ -47,7 +44,7 @@ Sobreviviste a la noche!
 ```
 ---
 
-## 🚀 Cómo ejecutar el proyecto
+## ▶️ Ejecución
 
 1. Clonar el repositorio o descargar el archivo
 2. Ejecutar en la terminal:
@@ -83,7 +80,4 @@ python python-terminal-game.py
 - Elige una acción inicial  
 - Según la decisión tomada, obtiene cierta cantidad de recursos  
 - Con esos recursos, el juego determina si sobrevive o no  
-- El usuario puede volver a jugar al finalizar  
-
-
-
+- El usuario puede volver a jugar al finalizar
