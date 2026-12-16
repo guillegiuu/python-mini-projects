@@ -191,6 +191,18 @@ Proyecto en Python que calcula el puntaje de palabras al estilo Scrabble utiliza
 
 ---
 
+### 🍝 [Basta Fazoolin' — Restaurant Management System](./mini-projects/basta-fazoolin/)
+
+Sistema de gestión de restaurantes desarrollado en Python con Programación Orientada a Objetos. Organiza negocios, franquicias y menús mediante clases relacionadas.
+
+- Clases e instancias (`Business`, `Franchise`, `Menu`)
+- Constructores, atributos y métodos (`__init__`, `__repr__`)
+- Composición de objetos
+- Listas y diccionarios
+- Consulta de horarios y cálculo de facturas
+
+---
+
 ### 🎰 [OOP Mini Projects - Casino Simulation](./mini-projects/python-oop-projects/README.md)
 
 Serie de mini proyectos enfocados en Programación Orientada a Objetos (OOP), mostrando la evolución desde una lógica simple hasta una simulación interactiva completa.
