@@ -1,16 +1,12 @@
 # 🧠 Git Basic Workflow - Mini Projects
 
-🟢 Nivel: Fácil
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Easy-brightgreen)
+![Topic](https://img.shields.io/badge/Topic-Files-green)
 
-Proyecto introductorio enfocado en lectura de archivos con Python y organización básica de proyectos, aplicando conceptos simples de Git y estructura de carpetas.
+> Proyecto introductorio enfocado en lectura de archivos con Python y organización básica de proyectos, aplicando conceptos simples de Git y estructura de carpetas.
 
----
-
-⬅️ [Proyecto anterior](../bicycle-world-cli)
-
-➡️ [Proyecto siguiente](../boredless-tourist)
-
-🏠 [Volver al menú de proyectos](../)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 

@@ -1,20 +1,16 @@
 # 📘 Gradebook
 
-🟢 Nivel: Fácil
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Easy-brightgreen)
+![Topic](https://img.shields.io/badge/Topic-Lists-green)
 
-Organización de materias y calificaciones usando listas.
+> Organización de materias y calificaciones usando listas.
 
----
-
-⬅️ [Proyecto anterior](../shipping-cost/README.md)
-
-➡️ [Proyecto siguiente](../lens-slice/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📌 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Listas
 - Listas bidimensionales
@@ -24,13 +20,13 @@ Organización de materias y calificaciones usando listas.
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./04-gradebook.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
 Registro inicial de notas:
@@ -40,7 +36,7 @@ Registro completo de notas:
 [['politics', 80], ['latin', 96], ['dance', 97], ['architecture', 65], ['physics', 98], ['calculus', 97], ['poetry', 'Pass'], ['history', 88], ['computer science', 100], ['visual arts', 98]]
 ```
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo estructurar datos con listas
 - Cómo acceder y modificar elementos

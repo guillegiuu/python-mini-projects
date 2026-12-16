@@ -1,20 +1,16 @@
 # 🎯 Hacking The Fender
 
-🔴 Nivel: Difícil
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Hard-red)
+![Topic](https://img.shields.io/badge/Topic-Files-green)
 
-Script que simula la detección de usuarios comprometidos leyendo un archivo CSV y generando alertas mediante archivos.
+> Script que simula la detección de usuarios comprometidos leyendo un archivo CSV y generando alertas mediante archivos.
 
----
-
-⬅️ [Proyecto anterior](../scrabble_project/README.md)
-
-➡️ [Proyecto siguiente](../python-oop-projects/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## ⚙️ Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Manejo de archivos con `open()`
 - Lectura de archivos CSV con `csv.DictReader`
@@ -26,13 +22,13 @@ Script que simula la detección de usuarios comprometidos leyendo un archivo CSV
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./hacking-the-fender.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
 Usuarios comprometidos detectados:
@@ -45,11 +41,10 @@ Archivo boss_message.json generado.
 ```
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo leer datos estructurados desde un CSV
 - Cómo transformar filas en diccionarios para trabajar más fácil
 - Cómo generar archivos automáticamente desde Python
 - Cómo manejar datos sensibles de forma programática
 - Cómo estructurar un script más cercano a un caso real
-
