@@ -1,10 +1,14 @@
 # 🎯 Longest Common Subsequence (LCS)
 
-🟡 Nivel: Medio
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Algorithms-green)
+
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📖 Descripción
+## 🎯 Descripción
 
 Longest Common Subsequence (LCS) es un proyecto enfocado en la implementación de programación dinámica para resolver uno de los problemas clásicos de algoritmos.
 
@@ -20,15 +24,7 @@ En este proyecto se trabajan conceptos como:
 
 ---
 
-⬅️ [Proyecto anterior](../a_sorted_tale/README.md)  
-
-➡️ [Proyecto siguiente](../Wilderness_Escape_Trees/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)  
-
----
-
-## ⚙️ Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Dynamic Programming  
 - Matrices (2D arrays)  
@@ -38,13 +34,13 @@ En este proyecto se trabajan conceptos como:
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./lcs.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 ```
  Buscando la subsecuencia común más larga entre:
  string_1 = ABCDEF
@@ -56,9 +52,8 @@ En este proyecto se trabajan conceptos como:
 
 ----
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo dividir un problema complejo en subproblemas  
 - Cómo usar una matriz para guardar resultados intermedios  
 - La diferencia entre subsecuencia y substring
-

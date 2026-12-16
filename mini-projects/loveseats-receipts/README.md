@@ -1,20 +1,16 @@
 # 🧾 LoveSeats Receipts
 
-🟢 Nivel: Fácil
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Easy-brightgreen)
+![Topic](https://img.shields.io/badge/Topic-Fundamentals-green)
 
-Simulación de un sistema de recibos con cálculo de impuestos.
+> Simulación de un sistema de recibos con cálculo de impuestos.
 
----
-
-⬅️ [Proyecto anterior](../block-letters/README.md)
-
-➡️ [Proyecto siguiente](../magic-8-ball/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)  
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📌 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Variables
 - Operaciones matemáticas
@@ -23,13 +19,13 @@ Simulación de un sistema de recibos con cálculo de impuestos.
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./02-loveseats_receipts.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
 Customer One Items:
@@ -42,8 +38,8 @@ Total: $333.09
 ```
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Organizar cálculos paso a paso  
 - Generar outputs claros  
-- Usar variables para datos reales  
+- Usar variables para datos reales
