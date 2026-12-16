@@ -1,8 +1,12 @@
 # 🟢 Manhattan Zoo
 
-Este script lee un archivo de texto (`meal-regimens.txt`) con las dietas de animales y muestra la información en consola.
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Easy-brightgreen)
+![Topic](https://img.shields.io/badge/Topic-Files-green)
 
-Simula un caso donde una aplicación necesita cargar datos desde un archivo externo y presentarlos de forma clara.
+> Este script lee un archivo de texto (`meal-regimens.txt`) con las dietas de animales y muestra la información en consola. Simula un caso donde una aplicación necesita cargar datos desde un archivo externo y presentarlos de forma clara.
+
+[🏠 Volver a Python Mini Projects](../../../README.md)
 
 ---
 
@@ -13,7 +17,7 @@ Simula un caso donde una aplicación necesita cargar datos desde un archivo exte
 
 ---
 
-## 🚀 Cómo ejecutar
+## ▶️ Ejecución
 
 ```bash
 python show_meals.py
@@ -21,7 +25,7 @@ python show_meals.py
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```
 === MANHATTAN ZOO - MEAL REGIMENS ===
@@ -38,15 +42,9 @@ Monkey:
 
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Leer archivos con open() y read()
 - Mostrar datos estructurados en consola
 - Separar datos (archivo .txt) de la lógica (Python)
 - Simular un caso más cercano a datos reales
-
----
-
-## 🔙 Navegación
-
-[← Volver a Git Basic Workflow](../)

@@ -1,20 +1,16 @@
 # 💈 Carly's Clippers
 
-🟡 Nivel: Medium
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Lists-green)
 
-Análisis de precios y servicios utilizando loops y listas.
+> Análisis de precios y servicios utilizando loops y listas.
 
----
-
-⬅️ [Proyecto anterior](../lens-slice/README.md)
-
-➡️ [Proyecto siguiente](../physics-class/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📌 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Loops (`for`)
 - Listas
@@ -25,13 +21,13 @@ Análisis de precios y servicios utilizando loops y listas.
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./06-carlys-clippers-loops.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
 Precio promedio de corte: 31.875
@@ -39,7 +35,7 @@ Nuevos precios: [23, 19, 34, 9, 29]
 Recaudación total: 108
 ```
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo recorrer listas con for
 - Cómo calcular promedios y modificar datos

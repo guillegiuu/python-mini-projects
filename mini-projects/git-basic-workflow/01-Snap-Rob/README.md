@@ -1,8 +1,12 @@
 # 🟢 SnapFit Robots, Inc.
 
-Este script lee un archivo de texto (`disclaimer.txt`) y muestra su contenido en consola.
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Easy-brightgreen)
+![Topic](https://img.shields.io/badge/Topic-Files-green)
 
-Simula un caso simple donde una aplicación necesita cargar información externa y presentarla al usuario.
+> Este script lee un archivo de texto (`disclaimer.txt`) y muestra su contenido en consola. Simula un caso simple donde una aplicación necesita cargar información externa y presentarla al usuario.
+
+[🏠 Volver a Python Mini Projects](../../../README.md)
 
 ---
 
@@ -13,14 +17,14 @@ Simula un caso simple donde una aplicación necesita cargar información externa
 
 ---
 
-## 🚀 Cómo ejecutar
+## ▶️ Ejecución
 
 ```bash
 python show_disclaimer.py
 ```
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```
 === DISCLAIMER ===
@@ -30,15 +34,9 @@ Use this program at your own risk.
 ```
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Abrir archivos con open()
 - Leer contenido con .read()
 - Mostrar información en consola
 - Separar lógica y datos (código vs archivo externo)
-
----
-
-## 🔙 Navegación
-
-[← Volver a Git Basic Workflow](../)
