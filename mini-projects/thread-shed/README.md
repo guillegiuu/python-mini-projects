@@ -1,20 +1,16 @@
 # 🧵 Thread Shed
 
-🟡 Medium (Intermediate+)
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Data-Cleaning-green)
 
-Sistema de procesamiento de datos en Python que limpia y organiza información de ventas almacenada en un string desordenado, separándola en estructuras más accesibles como listas.
+> Sistema de procesamiento de datos en Python que limpia y organiza información de ventas almacenada en un string desordenado, separándola en estructuras más accesibles como listas.
 
----
-
-⬅️ [Proyecto anterior](../boredless-tourist) 
-
-➡️ [Proyecto siguiente](../scrabble_project/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📌 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Manipulación de strings
 - Métodos de strings (`.split()`, `.strip()`, etc.)
@@ -25,13 +21,13 @@ Sistema de procesamiento de datos en Python que limpia y organiza información d
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./thread_shed.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```text
 Clientes:
@@ -48,11 +44,10 @@ Total de ventas:
 ```
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo limpiar datos desordenados en un string
 - Separar información en listas estructuradas
 - Aplicar métodos de strings para procesar datos
 - Iterar sobre datos para transformarlos
 - Pensar en términos de procesamiento de datos (input → limpieza → output)
-

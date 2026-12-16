@@ -1,10 +1,14 @@
 # 🚇 SkyRoute (Graphs)
 
-🟡 Nivel: Medio  
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Graphs-green)
+
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📖 Descripción
+## 🎯 Descripción
 
 SkyRoute es un proyecto enfocado en la implementación de **grafos (Graphs)** para construir un sistema de rutas entre estaciones de metro.
 
@@ -16,14 +20,9 @@ El objetivo principal es encontrar caminos entre distintos puntos utilizando alg
 Este proyecto simula cómo un sistema real de transporte podría calcular rutas entre estaciones.
 
 
-⬅️ [Proyecto anterior](../Wilderness_Escape_Trees/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
-
-
 ---
 
-## 🧠 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Grafos (Graphs)
 - Nodos (Stations)
@@ -76,7 +75,7 @@ En este proyecto:
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 ```
  =============================
  EJEMPLO DE OUTPUT
@@ -96,12 +95,10 @@ En este proyecto:
 
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo representar problemas reales con grafos  
 - Diferencia práctica entre BFS y DFS  
 - Cómo encontrar rutas en estructuras complejas  
 - Cómo usar diccionarios como grafos en Python  
 - Cómo pensar en términos de nodos y conexiones
-
-

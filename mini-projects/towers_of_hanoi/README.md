@@ -1,10 +1,14 @@
 # 🗼 Towers of Hanoi
 
-🟡 Nivel: Medio  
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Data-Structures-green)
+
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📖 Descripción
+## 🎯 Descripción
 
 **Towers of Hanoi** es un juego clásico implementado en Python utilizando estructuras de datos como pilas (*stacks*) y nodos (*nodes*).
 
@@ -16,21 +20,16 @@ El objetivo es mover todos los discos desde la torre izquierda hasta la torre de
 
 Este proyecto permite entender cómo funcionan las estructuras LIFO y cómo se aplican en un caso real.
 
-⬅️ [Proyecto anterior](../portfolio-project-py-terminal-game/README.md)
-
-➡️ [Proyecto siguiente](../blossom-hashmaps/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
 
 ---
 
-## 💻 Ver código
+## 💻 Código
 
 [Ver código](https://github.com/guillegiuu/python-mini-projects/blob/main/mini-projects/towers_of_hanoi/towers_of_hanoi.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 ```
 ¡Vamos a jugar Towers of Hanoi!
 
@@ -76,12 +75,10 @@ La cantidad mínima posible era 7 movimientos.
 ```
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Implementación de una pila (**Stack - LIFO**) usando nodos enlazados  
 - Manipulación de referencias entre objetos en estructuras dinámicas  
 - Aplicación práctica de estructuras de datos en un problema clásico  
 - Validación de reglas y control de errores en inputs del usuario  
-- Diseño de un flujo interactivo en terminal (CLI)  
-
-
+- Diseño de un flujo interactivo en terminal (CLI)
