@@ -1,18 +1,16 @@
 # 🔤 Block Letters (ASCII Art)
 
-🟢 Nivel: Fácil
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Easy-brightgreen)
+![Topic](https://img.shields.io/badge/Topic-Fundamentals-green)
 
-Proyecto simple en Python que imprime letras en formato ASCII.
+> Proyecto simple en Python que imprime letras en formato ASCII.
 
----
-
-➡️ [Siguiente proyecto](../loveseats-receipts/README.md)
- 
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 📌 Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - `print()`
 - Strings multilinea
@@ -20,13 +18,13 @@ Proyecto simple en Python que imprime letras en formato ASCII.
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./01-block_letters.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```
 GGGG
@@ -44,7 +42,7 @@ GGGG
 
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo trabajar con strings largos
 - Cómo estructurar output visual
