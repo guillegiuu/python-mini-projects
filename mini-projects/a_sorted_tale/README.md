@@ -1,10 +1,13 @@
 # 📚 A Sorted Tale
 
-🟡 Nivel: Medio
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Algorithms-green)
+
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
-
-## 📖 Descripción
+## 🎯 Descripción
 
 A Sorted Tale es un proyecto enfocado en la implementación y comprensión de algoritmos de ordenamiento en Python.
 
@@ -19,15 +22,7 @@ En este proyecto se trabajan conceptos como:
 
 ---
 
-⬅️ [Proyecto anterior](../blossom-hashmaps/README.md) 
-
-➡️ [Proyecto siguiente](../longest_common_subsequence/README.md)  
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md)
-
----
-
-## ⚙️ Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Bubble Sort
 - Merge Sort
@@ -38,13 +33,13 @@ En este proyecto se trabajan conceptos como:
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./a_sorted_tale.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 ```
  📚 A Sorted Tale - Sorting Demo
 
@@ -69,7 +64,7 @@ En este proyecto se trabajan conceptos como:
 ```
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo funcionan los algoritmos de ordenamiento más importantes
 - Diferencias de rendimiento entre distintos enfoques

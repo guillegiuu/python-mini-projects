@@ -1,10 +1,13 @@
 # 🌲 Wilderness Escape (Trees)
 
-🟡 Nivel: Medio
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-Data-Structures-green)
+
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
-
-## 📖 Descripción
+## 🎯 Descripción
 
 Wilderness Escape es un proyecto enfocado en la implementación de estructuras de datos tipo árbol (Tree) para construir una historia interactiva estilo *Choose Your Own Adventure*.
 
@@ -20,15 +23,7 @@ En este proyecto se trabajan conceptos como:
 
 ---
 
-⬅️ [Proyecto anterior](../longest_common_subsequence/README.md)
-
-➡️ [Proyecto siguiente](../skyroute_graph_search/README.md)
-
-🏠 [Volver al menú de proyectos](https://github.com/guillegiuu/python-mini-projects/blob/main/README.md) 
-
----
-
-## ⚙️ Conceptos utilizados
+## 🧠 Conceptos aplicados
 
 - Trees (Estructura de Árbol)
 - Nodos (Nodes)
@@ -39,13 +34,13 @@ En este proyecto se trabajan conceptos como:
 
 ---
 
-## ▶️ Código
+## 💻 Código
 
 👉 [Ver código](./Wild_Escape_Trees.py)
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 ```
  Estás en medio del bosque oscuro...
 
@@ -65,7 +60,7 @@ En este proyecto se trabajan conceptos como:
 ```
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Cómo modelar una historia usando árboles
 - Cómo conectar nodos con distintos caminos
