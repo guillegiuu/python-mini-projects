@@ -1,16 +1,16 @@
 # 🎰 Casino interactivo (POO)
 
-🔴 Nivel: Difícil  
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Hard-red)
+![Topic](https://img.shields.io/badge/Topic-OOP-green)
 
-Simulación completa de un casino interactivo aplicando Programación Orientada a Objetos (OOP), con múltiples rondas, validaciones y manejo dinámico del estado del jugador.
+> Simulación completa de un casino interactivo aplicando Programación Orientada a Objetos (OOP), con múltiples rondas, validaciones y manejo dinámico del estado del jugador.
 
-⬅️ [Proyecto anterior](./02-casino-con-historial-README.md)
-
-🏠 [Volver al proyecto principal](./README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 🧠 Qué hace este proyecto
+## 🎯 Descripción
 
 Este programa permite simular un sistema de apuestas interactivo donde el jugador puede realizar múltiples jugadas, tomar decisiones en tiempo real y ver cómo evoluciona su saldo.
 
@@ -24,7 +24,7 @@ Se integran clases, validaciones y flujo de ejecución continuo para representar
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```
 Bienvenido al Casino Interactivo
@@ -55,7 +55,7 @@ Historial:
 
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Diseño de sistemas usando múltiples clases
 - Interacción con el usuario (`input`)

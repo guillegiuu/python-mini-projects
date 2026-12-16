@@ -1,18 +1,16 @@
 # 🎰 Casino con historial
 
-🟡 Nivel: Medio  
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Medium-yellow)
+![Topic](https://img.shields.io/badge/Topic-OOP-green)
 
-Extensión del juego de cara o cruz agregando gestión de apuestas y registro de resultados a lo largo del tiempo.
+> Extensión del juego de cara o cruz agregando gestión de apuestas y registro de resultados a lo largo del tiempo.
 
-⬅️ [Proyecto anterior](./01-cara-o-cruz-README.md)  
-
-➡️ [Proyecto siguiente](./03-casino-interactivo-README.md)  
-
-🏠 [Volver al proyecto principal](./README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 🧠 Qué hace este proyecto
+## 🎯 Descripción
 
 Este programa simula un juego de apuestas donde un jugador puede realizar múltiples jugadas y llevar un seguimiento de su saldo y resultados.
 
@@ -26,7 +24,7 @@ Se incorpora un historial que permite almacenar cada jugada realizada, mostrando
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 
 ```
 Bienvenido al Casino
@@ -46,7 +44,7 @@ Historial:
 ```
 ---
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Manejo de estado en objetos
 - Uso de listas para almacenar historial
@@ -54,4 +52,3 @@ Historial:
 - Validación de apuestas
 - Separación de responsabilidades en clases
 - Evolución de un sistema simple a uno más completo
-

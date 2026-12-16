@@ -1,16 +1,16 @@
 # 🎰 Cara o Cruz (Básico)
 
-🟢 Nivel: Fácil  
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Level](https://img.shields.io/badge/Level-Easy-brightgreen)
+![Topic](https://img.shields.io/badge/Topic-OOP-green)
 
-Simulación simple de lanzamiento de moneda utilizando Programación Orientada a Objetos (OOP) en Python.
+> Simulación simple de lanzamiento de moneda utilizando Programación Orientada a Objetos (OOP) en Python.
 
-➡️ [Proyecto siguiente](./02-casino-con-historial-README.md)
-
-🏠 [Volver al proyecto principal](./README.md)
+[🏠 Volver a Python Mini Projects](../../README.md)
 
 ---
 
-## 🧠 Qué hace este proyecto
+## 🎯 Descripción
 
 Este programa permite simular un juego básico de cara o cruz donde un jugador puede realizar apuestas y obtener resultados aleatorios.
 
@@ -24,7 +24,7 @@ Se utiliza una estructura simple basada en clases para representar al jugador y 
 
 ---
 
-## 🧪 Ejemplo de output
+## 🧪 Ejemplo de salida
 ```
 Resultado: cara
 Ganaste 🎉
@@ -33,7 +33,7 @@ Saldo actual: $120
 ```
 
 
-## 🧠 Qué aprendí
+## 📚 Aprendizajes
 
 - Definición de clases (`class`)
 - Uso del método constructor (`__init__`)
